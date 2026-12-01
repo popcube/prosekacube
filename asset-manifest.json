@@ -1,13 +1,12 @@
 {
   "files": {
     "main.css": "/prosekacube/static/css/main.dc4d6ff2.css",
-    "main.js": "/prosekacube/static/js/main.d4ef3cd8.js",
+    "main.js": "/prosekacube/static/js/main.e06705fd.js",
     "static/js/453.f6dc6dce.chunk.js": "/prosekacube/static/js/453.f6dc6dce.chunk.js",
     "static/media/song_level_all.png": "/prosekacube/static/media/song_level_all.7d7319b8255bc0279f94.png",
     "static/media/song_length_all.png": "/prosekacube/static/media/song_length_all.976ac0ac2962b2e9e734.png",
     "static/media/2026_02_28.png": "/prosekacube/static/media/2026_02_28.81a5e7c3cb2710c77de8.png",
     "static/media/2025_12_31.png": "/prosekacube/static/media/2025_12_31.c1c2993f1f92e6ec7790.png",
-    "static/media/2025_11_30.png": "/prosekacube/static/media/2025_11_30.0b5e84caa68869a74954.png",
     "static/media/2026_07_31.png": "/prosekacube/static/media/2026_07_31.095415b8451340201cfa.png",
     "static/media/2026_10_31.png": "/prosekacube/static/media/2026_10_31.7743dca8717e116f9516.png",
     "static/media/2026_03_31.png": "/prosekacube/static/media/2026_03_31.b2f8e7ea4b67bf09930a.png",
@@ -17,17 +16,17 @@
     "static/media/2026_05_29.png": "/prosekacube/static/media/2026_05_29.9d855eff6001027c0f90.png",
     "static/media/2026_11_27.png": "/prosekacube/static/media/2026_11_27.98bc07f85f487ef088e7.png",
     "static/media/2026_06_30.png": "/prosekacube/static/media/2026_06_30.e5e7667b407804dc2d5a.png",
-    "static/media/song_level_latest.png": "/prosekacube/static/media/song_level_latest.74e0a79cb27f3bf80e69.png",
-    "static/media/song_length_latest.png": "/prosekacube/static/media/song_length_latest.c540b26211d38d084f31.png",
+    "static/media/song_level_latest.png": "/prosekacube/static/media/song_level_latest.76051985b4c47e9bf9da.png",
+    "static/media/song_length_latest.png": "/prosekacube/static/media/song_length_latest.3d36cafbc06241583d51.png",
     "static/media/livebonus_rec1.png": "/prosekacube/static/media/livebonus_rec1.93709495d668805bc7eb.png",
     "static/media/livebonus_rec2.png": "/prosekacube/static/media/livebonus_rec2.ce32e3eebc7905f8e468.png",
     "index.html": "/prosekacube/index.html",
     "main.dc4d6ff2.css.map": "/prosekacube/static/css/main.dc4d6ff2.css.map",
-    "main.d4ef3cd8.js.map": "/prosekacube/static/js/main.d4ef3cd8.js.map",
+    "main.e06705fd.js.map": "/prosekacube/static/js/main.e06705fd.js.map",
     "453.f6dc6dce.chunk.js.map": "/prosekacube/static/js/453.f6dc6dce.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.dc4d6ff2.css",
-    "static/js/main.d4ef3cd8.js"
+    "static/js/main.e06705fd.js"
   ]
 }
